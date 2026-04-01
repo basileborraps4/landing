@@ -1,0 +1,25 @@
+.banner {
+    background-image: linear-gradient(rgba(5, 5, 5, 0.8), rgba(106, 0, 255, 0.2)), url(../../images/galaxy.jpg);
+    color: white;
+    padding: 240px 0px;
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+}
+
+.banner h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 75px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.banner h2 {
+    font-family: 'Rajdhani', sans-serif;
+    font-size: 22px;
+    font-weight: 300;
+    margin-bottom: 50px;
+    color: #b388ff;
+    letter-spacing: 2px;
+    text-transform: none;
+}

@@ -1,0 +1,14 @@
+.btn-void {
+    background-color: transparent;
+    padding: 18px 45px;
+    color: #00f2ff;
+    font-family: 'Orbitron', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    border: 2px solid #00f2ff;
+}
+
+.btn-void:hover {
+    background-color: #00f2ff;
+    color: #050505;
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.5);}
